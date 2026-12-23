@@ -1,0 +1,57 @@
+[
+    {
+        "TC_id": "TC001",
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "invalidusername": "abcf",
+        "invalidpassword": "eqr432",
+        "myproduct": "Sauce Labs Bolt T-Shirt",
+        "firstname": "Muhammad",
+        "lastname": "ishaq",
+        "zip": "56776"
+    },
+    {
+        "TC_id": "TC002",
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "invalidusername": "abcf",
+        "invalidpassword": "eqr432",
+        "myproduct": "Sauce Labs Backpack",
+        "firstname": "ishaq",
+        "lastname": "kuruniyan",
+        "zip": "676504"
+    },
+    {
+        "TC_id": "TC003",
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "invalidusername": "abcf",
+        "invalidpassword": "eqr432",
+        "myproduct": "Sauce Labs Bike Light",
+        "firstname": "ishaq",
+        "lastname": "kuruniyan",
+        "zip": "676504"
+    },
+    {
+        "TC_id": "TC004",
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "invalidusername": "abcf",
+        "invalidpassword": "eqr432",
+        "myproduct": "Sauce Labs Onesie",
+        "firstname": "ishaq",
+        "lastname": "kuruniyan",
+        "zip": "676504"
+    },
+    {
+        "TC_id": "TC005",
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "invalidusername": "abcf",
+        "invalidpassword": "eqr432",
+        "myproduct": "Sauce Labs Fleece Jacket",
+        "firstname": "ishaq",
+        "lastname": "kuruniyan",
+        "zip": "676504"
+    }
+]

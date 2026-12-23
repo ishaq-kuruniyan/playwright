@@ -13,3 +13,9 @@ test("mytest",async({page})=>{
 //git config --global  user.email "muhdishaqk10@gmail.com"
 //git commit -m "first commit"
 //git push -u origin main
+
+// npm run config_run singleform.spec.js
+// npx playwright test jsalert.spec.js  --config=playwright.config1.js --project=chromeproject
+
+//npm run config_run locators.spec.js  
+//npx playwright jsalert.spec.js  --config=playwright.config1.js

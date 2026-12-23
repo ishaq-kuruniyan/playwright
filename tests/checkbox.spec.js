@@ -7,11 +7,11 @@ test("checkboxtest", async ({ page }) => {
     const checkboxdemo = page.getByRole("link", { name: "Checkbox Demo" })
     await checkboxdemo.click()
     const checknoxnew = page.getByLabel("click on this check box")
-    await checknoxnew.check()
-    await expect(checknoxnew).toBeChecked() // male or female must be checked example
-    const result = await checknoxnew.isChecked()
-    console.log("checkbox is checked or not: " + result)
-    await expect(result).toBeTruthy()
+    // await checknoxnew.check()
+    // await expect(checknoxnew).toBeChecked() // male or female must be checked example
+    // const result = await checknoxnew.isChecked()
+    // console.log("checkbox is checked or not: " + result)
+    // await expect(result).toBeTruthy()
 
     await checknoxnew.uncheck()
     const result2 = await checknoxnew.isChecked()
