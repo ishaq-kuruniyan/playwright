@@ -19,3 +19,5 @@ test("mytest",async({page})=>{
 
 //npm run config_run locators.spec.js  
 //npx playwright jsalert.spec.js  --config=playwright.config1.js
+
+//npx cucumber-js --tags "@positive"
