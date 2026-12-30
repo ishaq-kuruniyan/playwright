@@ -8,7 +8,7 @@ Feature: Ecommerce app testing
         When Enter the user details "<firstname>","<lastname>","<postalcode>" and proceed with checkout
         Then verify the order placed
 
-    Examples:
+        Examples:
             | username      | password     | product                 | firtsname | lastname  | postalcode |
             | standard_user | secret_sauce | Sauce Labs Bolt T-Shirt | Muhammad  | ishaq     | 56776      |
             | standard_user | secret_sauce | Sauce Labs Backpack     | ishaq     | kuruniyan | 676504     |
@@ -17,6 +17,11 @@ Feature: Ecommerce app testing
 
     @negative
     Scenario:checking negative scenarios
-        Given Login application with wrongpassword "standard_user" and "wrongpassowrd"
+        Given Login application with wrongpassword "<username>" and "<wrong_password>"
         When user select a  login button
         Then verify error message
+        
+  Examples:
+            | username      | wrong_password |
+            | standard_user | wrongpassword  |
+            | standard_user | sdf  |
